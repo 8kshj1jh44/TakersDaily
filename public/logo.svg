@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Takers Daily logo">
+  <defs>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2D5A3C"/>
+      <stop offset="1" stop-color="#154526"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#F6EFE9"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="none" stroke="#154526" stroke-opacity="0.15"/>
+  <!-- rising steam -->
+  <path d="M24 14c-2 3-2 5 0 8M32 12c-2 4-2 6 0 9M40 14c-2 3-2 5 0 8" stroke="#8C5E3C" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <!-- matcha bowl -->
+  <path d="M16 36h32l-3 14a4 4 0 0 1-4 3H23a4 4 0 0 1-4-3z" fill="url(#bowl)"/>
+  <!-- whisk handle -->
+  <rect x="30" y="20" width="4" height="12" rx="2" fill="#2B1810"/>
+  <path d="M22 20h20v6H22z" fill="#2B1810"/>
+  <!-- leaf -->
+  <path d="M40 22c4-6 9-7 12-6-1 6-6 9-11 8z" fill="#2D5A3C"/>
+  <path d="M40 22c2 3 6 4 8 3" stroke="#154526" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</svg>

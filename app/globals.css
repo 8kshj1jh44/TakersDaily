@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6efe9;
+  --foreground: #154526;
+}
+
+@theme inline {
+  --color-matcha-deep: #154526;
+  --color-matcha-light: #2d5a3c;
+  --color-oat-cream: #f6efe9;
+  --color-oat-surface: #ede4dc;
+  --color-espresso-earth: #2b1810;
+  --color-sand-muted: #8c5e3c;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-oat-cream);
+  color: var(--color-espresso-earth);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-matcha-light);
+  color: var(--color-oat-cream);
+}
+
+/* Torn-paper rag edges for cards and section dividers */
+.torn-edge {
+  position: relative;
+  --torn: var(--color-oat-cream);
+}
+
+.torn-edge--top::before,
+.torn-edge--bottom::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 18px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 0 100%, var(--torn) 0 6px, transparent 6px) 0 0/12px 12px repeat-x,
+    radial-gradient(circle at 0 0, transparent 0 6px, var(--torn) 6px) 0 0/17px 17px repeat-x;
+}
+
+.torn-edge--top::before {
+  top: -8px;
+}
+
+.torn-edge--bottom::after {
+  bottom: -8px;
+  transform: rotate(180deg);
+}
+
+/* Matcha-powder speckle + ground-coffee grain backgrounds */
+.bg-matcha-speckle {
+  background-color: var(--color-matcha-deep);
+  background-image: radial-gradient(rgba(246, 239, 233, 0.16) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.bg-coffee-grain {
+  background-color: #221309;
+  background-image:
+    radial-gradient(rgba(246, 239, 233, 0.12) 1px, transparent 1px),
+    radial-gradient(rgba(246, 239, 233, 0.07) 1px, transparent 1px);
+  background-size: 12px 12px, 22px 22px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
